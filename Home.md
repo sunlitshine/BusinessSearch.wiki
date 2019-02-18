@@ -11,4 +11,7 @@ SearchBusiness a simple Android app using the Yelp Fusion API to allow the user 
 * Clicking on a result, it will display a business details page in the browser
 
 ### **Screenshots**
-![](file:///Users/shansong/Desktop/search_result.png)
+* Screenshot of a search result
+https://github.com/sunlitshine/BusinessSearch/blob/master/screenshots/search_result.png
+* Video record of using the app
+https://github.com/sunlitshine/BusinessSearch/blob/master/screenshots/screen_record.mp4
